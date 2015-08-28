@@ -15,19 +15,19 @@ The 6x connector also exposes the base Common Framework library which allows for
 
 1. Create a configuration manager and specify the application type.  Configuration manager should be extended per utility.
 
-APPLICATION appType = APPLICATION.PROTEX;
-ConfigurationManager cf = new ConfigurationManager(configFileLocation, appType);
+`APPLICATION appType = APPLICATION.PROTEX;`
+`ConfigurationManager cf = new ConfigurationManager(configFileLocation, appType);`
 
 2. Create a Protex Server Wrapper (same applies for Code Center) with the configuration manager.
 
-boolean useAuth = true;
-ProtexServerWrapper psw = new ProtexServerWrapper(cf.getServerBean(), cf , useAuth );
+`boolean useAuth = true;`
+`ProtexServerWrapper psw = new ProtexServerWrapper(cf.getServerBean(), cf , useAuth );`
 
 The server bean contains the connectivity information specified in the configuration file. 
 
 3.  Use the server wrapper to perform tasks against Protex
 For example:  Get a project
 
-ProjectPojo protexProject = psw .getProjectByName("MyProtexProject");
+`ProjectPojo protexProject = psw .getProjectByName("MyProtexProject");`
 
 
