@@ -1,8 +1,8 @@
-### # Summary
+### Summary
 
 The 6x connector can be used in all Black Duck utilities that need to interface with a 6.x Protex or Code Center server.  
 
-### # Build
+### Build
 
 mvn clean install 
 
